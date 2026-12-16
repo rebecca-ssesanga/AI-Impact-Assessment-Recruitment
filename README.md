@@ -96,7 +96,7 @@ Deployment readiness should be supported by evidence of:
 | Document | Description |
 |---|---|
 | [AI Impact Assessment — PDF](AI_Impact_Assessment_Final.pdf) | Complete assessment for professional review |
-| [AI Impact Assessment — Word](AI_Impact_Assessment_Final.docx) | Editable assessment document |
+| [AI Impact Assessment — Word](https://github.com/rebecca-ssesanga/AI-Impact-Assessment-Recruitment/blob/main/AI_Impact_Assessment.docx) | Editable assessment document |
 
 ## 9. Limitations
 
